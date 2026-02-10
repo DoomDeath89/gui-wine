@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Java
+*.class
+/target/
+
+# General
+.DS_Store
+.env
